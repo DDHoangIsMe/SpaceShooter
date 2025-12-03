@@ -6,10 +6,10 @@ public class BoardControl : MonoBehaviour
 {
     private const int SIZE_BOARD = 8;
 
-    [SerializeFields]
+    [SerializeField]
     private GameObject _gridPref;
 
-    private GameObject[][];
+    private GameObject[][] _matrix;
 
     void Awake()
     {
