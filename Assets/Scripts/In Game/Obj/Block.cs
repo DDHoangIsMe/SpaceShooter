@@ -3,12 +3,15 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.U2D;
 
-public class Block : MonoBehaviour
+public class Block : MonoBehaviour//, ITokenDispose
 {
     [SerializeField]
-    private SpriteRenderer _block, _cover;
+    protected SpriteRenderer _block, _cover;
 
-    void Awake()
+    protected int _typeBlockData;
+    // protected CoroutineToken _token;
+
+    protected virtual void Awake()
     {
         if (_block == null)
         {
@@ -20,31 +23,46 @@ public class Block : MonoBehaviour
         }
     }
 
-    public void ChangeSpriteBlock(string name)
+    void OnDisable()
     {
-        if (_block.gameObject.activeInHierarchy)
+        HideBlock();
+
+        // ((ITokenDispose)this).DisposeToken(ref _token);
+        // if (TimeCounter.Instance != null)
+        // {
+        //     _token = TimeCounter.Instance.StartCountDownWToken(-1, () =>
+        //     {
+        //         transform?.SetParent(GameControl.Instance.DynamicPos ?? null);
+        //     });
+        // }
+    }
+
+    public virtual void ChangeSpriteBlock(string name, int type = 0)
+    {
+        if (!_block.gameObject.activeInHierarchy)
         {
             _block.gameObject.SetActive(true);
         }
-        _block.sprite = GameControl.GetSpriteBlock(name);
+        _block.sprite = GameControl.Instance.GetSpriteBlock(name);
+        _typeBlockData = type;
     }
 
-    public void ChangeSpriteCover(string name)
+    public virtual void ChangeSpriteCover(string name)
     {
-        if (_cover.gameObject.activeInHierarchy)
+        if (!_cover.gameObject.activeInHierarchy)
         {
             _cover.gameObject.SetActive(true);
         }
-        _cover.sprite = GameControl.GetSpriteBlock(name);
+        _cover.sprite = GameControl.Instance.GetSpriteBlock(name);
     }
 
-    public void HideBlock()
+    public virtual void HideBlock()
     {
         _block.gameObject.SetActive(false);
         HideCover();
     }
 
-    public void HideCover()
+    public virtual void HideCover()
     {
         _cover.gameObject.SetActive(false);
     }

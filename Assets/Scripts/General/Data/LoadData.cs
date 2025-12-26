@@ -5,7 +5,7 @@ using System.Threading.Tasks;
 using UnityEngine.AddressableAssets;
 using UnityEngine.ResourceManagement.AsyncOperations;
 
-namespace TowerDefense.Data
+namespace SpaceShooter.Data
 {
     public static class LoadData
     {
@@ -66,7 +66,7 @@ namespace TowerDefense.Data
             }
             else
             {
-                "Attempted to unload a null addressable asset.".LogWarning();
+                // "Attempted to unload a null addressable asset.".LogWarning();
             }
         }
 

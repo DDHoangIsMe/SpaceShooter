@@ -1,0 +1,143 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bb201cd4f81adf40929f0bceb374890, type: 3}
+  m_Name: LongTextLoad
+  m_EditorClassIdentifier: 
+  ContentPolicy: "PRIVACY POLICY\\nLast updated November 07, 2025\\n\\n1. WHAT INFORMATION
+    DO WE COLLECT?\\nWe collect personal information you provide, such as usernames
+    when you interact with us or use our Services. If you make purchases, payment
+    data may be collected and processed by Google Play in accordance with their Privacy
+    Policy.\\nWe may also collect device-related data (e.g., device ID, model, OS,
+    IP address) to ensure app functionality, security, and analytics. We do not collect
+    sensitive personal information.\\nIf our app uses Google APIs, we comply with
+    the Google API Services User Data Policy, including Limited Use requirements.\\n\\n2.
+    HOW DO WE PROCESS YOUR INFORMATION?\\nWe use your data to operate and improve
+    our Services, manage accounts, deliver features, ensure security, and meet legal
+    requirements. Additional uses may apply with your consent.\\n\\n3. WHEN AND WITH
+    WHOM DO WE SHARE YOUR PERSONAL INFORMATION?\\nWe may share your data with trusted
+    third-party service providers (e.g., cloud services, ad networks) who help us
+    operate and improve the app. These parties are contractually required to protect
+    your data and use it only as instructed.\\nWe may also share your information
+    in cases such as business transfers (e.g., mergers or acquisitions) or when using
+    third-party offer walls that reward users for completing ads. In such cases,
+    a unique ID may be shared to credit your account and prevent fraud.\\n\\n4. WHAT
+    IS OUR STANCE ON THIRD-PARTY WEBSITES?\\nOur Services may include links or ads
+    from third parties not affiliated with us. We are not responsible for their content,
+    privacy practices, or how they handle your data. Any information you share with
+    them is outside the scope of this Privacy Policy. Please review their policies
+    before interacting.\\n\\n5. DO WE OFFER ARTIFICIAL INTELLIGENCE-BASED PRODUCTS?\\nWe
+    may offer features powered by artificial intelligence (e.g., image generation)
+    through third-party providers. Your input and related data may be shared with
+    these providers to deliver the service, in accordance with this Privacy Policy.
+    Do not use AI features in ways that violate their terms.\\n\\n6. HOW LONG DO
+    WE KEEP YOUR INFORMATION?\\nWe keep your personal information only as long as
+    needed for the purposes described, or as required by law. When no longer needed,
+    we delete or anonymize your data, or securely store it until deletion is possible.\\n\\n7.
+    HOW DO WE KEEP YOUR INFORMATION SAFE?\\nWe use reasonable technical and organizational
+    measures to protect your personal data. However, no system is 100% secure, so
+    any data transmission is at your own risk. Please use our Services in a secure
+    environment.\\n\\n8. WHAT ARE YOUR PRIVACY RIGHTS?\\nYou may review, update,
+    or delete your account at any time by contacting us. If we rely on your consent
+    to process data, you can withdraw it anytime. Account deletion may retain some
+    data for legal or security reasons.\\nFor questions, email us at ner.contactwork@gmail.com.\\n\\n9.
+    CONTROLS FOR DO-NOT-TRACK FEATURES\\nMost web browsers and some mobile operating
+    systems and mobile applications include a Do-Not-Track (\\\"DNT\\\") feature
+    or setting you can activate to signal your privacy preference not to have data
+    about your online browsing activities monitored and collected. At this stage,
+    no uniform technology standard for recognizing and implementing DNT signals has
+    been finalized. As such, we do not currently respond to DNT browser signals or
+    any other mechanism that automatically communicates your choice not to be tracked
+    online. If a standard for online tracking is adopted that we must follow in the
+    future, we will inform you about that practice in a revised version of this Privacy
+    Notice.\\n\\n10. COMMUNITY LINKS\\nOur app includes a link to our official Discord
+    community. Participation in the Discord server is voluntary and subject to Discord\u2019s
+    own Privacy Policy. We do not collect or store any personal information from
+    users through this link.\\n\\n11. HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA
+    WE COLLECT FROM YOU?\\nYou may have the right to access, correct, or delete your
+    personal data, depending on your local laws. To make a request, please contact
+    us at ner.contactwork@gmail.com."
+  ContentTerm: "TERM OF USE\\nLast updated November 07, 2025\\n\\n1. OUR SERVICES\\nThe
+    information provided when using the Services is not intended for distribution
+    to or use by any person or entity in any jurisdiction or country where such distribution
+    or use would be contrary to law or regulation or which would subject us to any
+    registration requirement within such jurisdiction or country. Accordingly, those
+    persons who choose to access the Services from other locations do so on their
+    own initiative and are solely responsible for compliance with local laws, if
+    and to the extent local laws are applicable.\\n\\n2. INTELLECTUAL PROPERTY RIGHTS\\nYou
+    are granted a limited, non-transferable license to access and use the Services
+    and Content for personal or internal business use only. You may not copy, reproduce,
+    distribute, or exploit any part of the Services or Content for commercial purposes
+    without our written permission.\\n\\n3. USER REGISTRATION\\nYou may be required
+    to register to use the Services. You agree to keep your password confidential
+    and will be responsible for all use of your account and password. We reserve
+    the right to remove, reclaim, or change a username you select if we determine,
+    in our sole discretion, that such username is inappropriate, obscene, or otherwise
+    objectionable.\\n\\n4. PURCHASES AND PAYMENT\\nAll purchases are non-refundable.
+    We accept Visa, Mastercard, and PayPal, and all payments are in US dollars. You
+    agree to provide accurate and up-to-date account and payment information.\\nWe
+    may adjust prices, add taxes, and correct pricing errors at any time. You authorize
+    us to charge your selected payment method upon placing an order.\\nWe reserve
+    the right to refuse, limit, or cancel orders at our discretion, especially those
+    that appear to be placed by resellers or violate our policies.\\n\\n5. PROHIBITED
+    ACTIVITIES\\nYou agree to use the Services only for lawful, personal purposes.
+    You must not:\\n- Use the Services for unauthorized commercial activities or
+    data collection\\n- Mislead, impersonate, or harm other users or our team\\n-
+    Interfere with security features, disrupt service, or upload harmful content
+    (e.g., viruses, spam)\\n- Use bots, scripts, or automated tools to access or
+    manipulate the Services\\n- Reverse engineer, copy, or modify any part of the
+    app\u2019s software\\n- Violate laws, abuse support channels, or attempt to bypass
+    access controls\\n- Sell or transfer your account or profile without permission\\nAny
+    violation may result in suspension or termination of your access.\\n\\n6. MOBILE
+    APPLICATION LICENSE\\nWe grant you a limited, non-transferable, revocable license
+    to install and use our Android app on your personal device, strictly in accordance
+    with these Terms.\\nYou agree not to:\\n- Modify, reverse engineer, or copy the
+    app\u2019s code.\\n- Use the app for commercial or competitive purposes.\\n-
+    Violate laws or third-party agreements while using the app.\\n- Share the app
+    over a network or use automated tools to access it.\\n- Remove or alter any copyright
+    or trademark notices.\\nThe app is distributed via Google Play, and you must
+    follow Google Play\u2019s terms of service. Google is not responsible for support
+    or warranties. If the app fails to meet expectations, you may request a refund
+    through Google Play, subject to their policies.\\n\\n7. PRIVACY POLICY\\nWe care
+    about data privacy and security. Please review our Privacy Policy. By using the
+    Services, you agree to be bound by our Privacy Policy, which is incorporated
+    into these Legal Terms. Please be advised the Services are hosted in Vietnam
+    and United States. If you access the Services from any other region of the world
+    with laws or other requirements governing personal data collection, use, or disclosure
+    that differ from applicable laws in Vietnam and United States, then through your
+    continued use of the Services, you are transferring your data to Vietnam and
+    United States, and you expressly consent to have your data transferred to and
+    processed in Vietnam and United States.\\n\\n8. TERM AND TERMINATION\\nThese
+    Terms remain effective while you use the Services. We may suspend or terminate
+    your access at any time, without notice, for any reason \u2014 including violations
+    of these Terms or applicable laws.\\nIf your account is terminated, you may not
+    create a new one under your name or another identity. We also reserve the right
+    to pursue legal action if necessary.\\n\\n9. MODIFICATIONS AND INTERRUPTIONS\\nWe
+    may change, suspend, or discontinue any part of the Services at any time without
+    notice. We do not guarantee continuous availability and may experience technical
+    issues or perform maintenance that causes interruptions.\\nWe are not liable
+    for any loss or inconvenience caused by downtime, and we are not obligated to
+    provide updates or support.\\n\\n10. GOVERNING LAW\\nThese Legal Terms shall
+    be governed by and defined following the laws of Vietnam. NER Studio and yourself
+    irrevocably consent that the courts of Vietnam shall have exclusive jurisdiction
+    to resolve any dispute which may arise in connection with these Legal Terms.\\n\\n11.
+    DISCLAIMER\\nThe Services are provided \u201Cas is\u201D and \u201Cas available.\u201D
+    You use them at your own risk. We disclaim all warranties, express or implied,
+    including merchantability, fitness for a particular purpose, and non-infringement.\\nWe
+    are not responsible for any errors, interruptions, security breaches, or damages
+    resulting from your use of the Services. We do not guarantee the accuracy of
+    content or endorse any third-party products or services linked or advertised
+    through the app. Please use your best judgment when interacting with external
+    providers.\\n\\n12. LIMITATIONS OF LIABILITY\\nIN NO EVENT WILL WE OR OUR DIRECTORS,
+    EMPLOYEES, OR AGENTS BE LIABLE TO YOU OR ANY THIRD PARTY FOR ANY DIRECT, INDIRECT,
+    CONSEQUENTIAL, EXEMPLARY, INCIDENTAL, SPECIAL, OR PUNITIVE DAMAGES, INCLUDING
+    LOST PROFIT, LOST REVENUE, LOSS OF DATA, OR OTHER DAMAGES ARISING FROM YOUR USE
+    OF THE SERVICES, EVEN IF WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES."

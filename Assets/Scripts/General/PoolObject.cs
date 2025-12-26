@@ -4,8 +4,8 @@ using System.Collections.Generic;
 using System.Text;
 using System.Threading.Tasks;
 using DG.Tweening;
-using PlayFab.Internal;
-using TowerDefense.Data;
+// using PlayFab.Internal;
+using SpaceShooter.Data;
 using UnityEngine;
 using UnityEngine.AddressableAssets;
 using UnityEngine.ResourceManagement.AsyncOperations;
@@ -27,9 +27,7 @@ public class PoolObject : MonoBehaviour
         switch (param.Source)
         {
             case SourcePooling.Resources:
-                objectToPool = LoadData.LoadFromResources<GameObject>(param.Name);
-                objectToPool.SetActive(false);
-                _preloadCor = StartCoroutine(InitPool());
+                InitTypeResource(param.Name);
                 break;
             case SourcePooling.Addressables:
                 _handle = await LoadData.LoadFromAddressables<GameObject>(param.Name);
@@ -42,6 +40,18 @@ public class PoolObject : MonoBehaviour
             default:
                 break;
         }
+    }
+
+    public void InitTypeResource(string name, int quantity = 0)
+    {
+        if (quantity > 0)
+        {
+            amountToPool = quantity;
+        }
+
+        objectToPool = LoadData.LoadFromResources<GameObject>(name);
+        objectToPool.SetActive(false);
+        _preloadCor = StartCoroutine(InitPool());
     }
 
     private IEnumerator InitPool()
@@ -117,7 +127,7 @@ public class PoolObject : MonoBehaviour
         _modelExclude += value;
         if (_modelExclude < 0)
         {
-            $"{gameObject.name}error exclude".LogError();
+            // $"{gameObject.name}error exclude".LogError();
         }
     }
     #endregion

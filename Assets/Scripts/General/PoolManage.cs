@@ -29,16 +29,6 @@ public class PoolManage : SceneSingleton<PoolManage>
 {
     public Dictionary<string, PoolObject> poolDictionary = new Dictionary<string, PoolObject>();
 
-    //Preload
-    public async Task<GameObject> GetObjectFromPool(ParamInitPool param)
-    {
-        if (!poolDictionary.ContainsKey(param.Name))
-        {
-            await GeneratePool(param);
-        }
-        return poolDictionary[param.Name].GetObjectFromPool();
-    }
-
     //Instance load
     public GameObject GetObjectFromPool(string name = "")
     {
@@ -47,6 +37,43 @@ public class PoolManage : SceneSingleton<PoolManage>
             return poolDictionary[name].GetObjectFromPool();
         }
         return null;
+    }
+
+    #region Use resource only
+    /// <summary>
+    /// Using Resource get object
+    /// </summary>
+    /// <param name="name"></param>
+    /// <param name="quantity">Minimum object in pool</param>
+    /// <returns></returns>
+    public GameObject GetObjFromPool(string name, int quantity = 1)
+    {
+        if (!poolDictionary.ContainsKey(name))
+        {
+            GeneratePool(name, quantity);
+        }
+        return poolDictionary[name].GetObjectFromPool();
+    }
+    
+    public void GeneratePool(string name, int quantity)
+    {
+        GameObject pool = new GameObject(name + "-Pool");
+        pool.transform.parent = transform;
+        PoolObject poolObject = pool.AddComponent<PoolObject>();
+        poolObject.InitTypeResource(name, quantity);
+        poolDictionary.Add(name, poolObject);
+    }
+    #endregion
+
+    #region Use Addressable
+    //Preload
+    public async Task<GameObject> GetObjectFromPool(ParamInitPool param)
+    {
+        if (!poolDictionary.ContainsKey(param.Name))
+        {
+            await GeneratePool(param);
+        }
+        return poolDictionary[param.Name].GetObjectFromPool();
     }
 
     private async Task GeneratePool(ParamInitPool param)
@@ -60,6 +87,7 @@ public class PoolManage : SceneSingleton<PoolManage>
             poolDictionary.Add(param.Name, poolObject);
         }
     }
+    #endregion
 
     public void SetOffGameObj(GameObject obj, float delayT = 1)
     {

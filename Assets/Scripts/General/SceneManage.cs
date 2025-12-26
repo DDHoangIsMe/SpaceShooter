@@ -108,10 +108,13 @@ public class SceneManage : Singleton<SceneManage>, ISubject
         // int soundIdx = 0;
         // switch (sceneName)
         // {
-        //     case ValueData.HOME:
+        //     case ValueData.CORE_SCENE_NAME:
+        //         soundIdx = 0;
+        //         break;
+        //     case ValueData.HOME_SCENE_NAME:
         //         soundIdx = 1;
         //         break;
-        //     case ValueData.STAGE_EASY:
+        //     case ValueData.GAME_SCENE_NAME:
         //         soundIdx = 2;
         //         break;
         // }
@@ -134,7 +137,7 @@ public class SceneManage : Singleton<SceneManage>, ISubject
     public IEnumerator ChangeSceneWithLoadingIE(string sceneName, string subSceneName = null, float timeAnimate = 1f, float minTimeLoad = 1f)
     {
         // Setting up
-        Application.backgroundLoadingPriority = ThreadPriority.High;
+        // Application.backgroundLoadingPriority = ThreadPriority.High;
         Scene currentScene = SceneManager.GetActiveScene();
         subSceneName ??= LOADING_SCENE;
 
@@ -158,7 +161,9 @@ public class SceneManage : Singleton<SceneManage>, ISubject
         // Unload current scene and load target scene
         RemoveScene(currentScene.name);
         _asyncOperation = AddScene(sceneName);
-        _asyncOperation.completed += (op) => { Application.backgroundLoadingPriority = ThreadPriority.Low; };
+        _asyncOperation.completed += (op) => { 
+            // Application.backgroundLoadingPriority = ThreadPriority.Low; 
+        };
 
         if (_asyncOperation != null)
         {

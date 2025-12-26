@@ -189,6 +189,14 @@ namespace Coffee.UIExtensions
 			}
 		}
 
+		public void PlaySafe()
+        {
+            if (gameObject.activeInHierarchy)
+            {
+                Play(1);
+            }
+        }
+
 		/// <summary>
 		/// Play effect.
 		/// </summary>

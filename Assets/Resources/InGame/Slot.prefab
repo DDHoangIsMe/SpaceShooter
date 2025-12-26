@@ -16,7 +16,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &9216652332036445237
 RectTransform:
   m_ObjectHideFlags: 0
@@ -52,7 +52,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _block: {fileID: 9175171817617094977}
   _cover: {fileID: 2355184247295042143}
-  _atlas: {fileID: 100100200, guid: 7c1105ed22d0bcc45ad79d458281134a, type: 3}
 --- !u!1 &5657060159924748229
 GameObject:
   m_ObjectHideFlags: 0
@@ -69,7 +68,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &6973972675580304795
 RectTransform:
   m_ObjectHideFlags: 0
@@ -157,7 +156,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &7640711544767043157
 RectTransform:
   m_ObjectHideFlags: 0

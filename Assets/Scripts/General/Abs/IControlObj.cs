@@ -1,12 +1,9 @@
 public interface IControlObj<T>
 {
-    void Init(bool isIdx = false);
+    void Init();
 
     //Basic role
     void ListenEventInit(T param);
 
-    void ListenEventInit(T param, int idx)
-    {
-
-    }
+    void ListenEventInit(T param, int idx);
 }

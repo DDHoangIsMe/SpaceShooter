@@ -8,6 +8,8 @@ public abstract class AbstractControlObj<T, T1> : MonoBehaviour, IControlObj<T1>
     [SerializeField]
     protected List<T> _listObj = new List<T>();
 
+    protected bool _isIdx = false;
+
     protected virtual void Awake()
     {
         Init();
@@ -25,7 +27,7 @@ public abstract class AbstractControlObj<T, T1> : MonoBehaviour, IControlObj<T1>
         }
     }
 
-    public virtual void Init(bool isIdx = false)
+    public virtual void Init()
     {
         try
         {
@@ -45,7 +47,7 @@ public abstract class AbstractControlObj<T, T1> : MonoBehaviour, IControlObj<T1>
 
         for (int i = 0; i < _listObj.Count; i++)
         {
-            if (isIdx)
+            if (_isIdx)
             {
                 _listObj[i].Init(ListenEventInit, i);
             }
